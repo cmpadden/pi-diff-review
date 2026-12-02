@@ -12,7 +12,7 @@ describe("turn-based overlay", () => {
 index 1111111..2222222 100644
 --- a/src/example.ts
 +++ b/src/example.ts
-@@ -1,4 +1,4 @@
+@@ -1,3 +1,4 @@
  keep
 -before
 +after

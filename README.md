@@ -102,11 +102,12 @@ Open one or more files or folders with `/view`:
 - `[/]` to jump to the previous or next file
 - `f` to focus the current file, or clear file focus
 - `t` toggles the left file sidebar
-- `ctrl-u` / `ctrl-d` to move up/down by half a page
+- `ctrl-u` / `ctrl-d` or `PgUp` / `PgDown` to move up/down by half a page
 - `s` toggles inline comments/explanations
 - `v` toggles the diff between unified and side-by-side split rendering
 - `w` toggles line wrap for long diff lines
 - `?` toggles an AI-generated explanation for the current hunk
+- `a` opens an inline prompt to ask a question about the current hunk or file
 - `/` searches visible diff text, highlights matches, and `n/N` moves between them while a search is active
 - `J/K` to extend a highlighted selection into a comment range
 - `esc` clears the active selection, or exits review when no selection is active
